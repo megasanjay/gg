@@ -22,8 +22,8 @@ export function Hero() {
           Specifications, Section 13.
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
-          <Button href="/#experience">View My Experience</Button>
-          <Button href="/resume.pdf" variant="secondary" newTab>
+          <Button href="/#experience" event="hero-view-experience">View My Experience</Button>
+          <Button href="/resume.pdf" variant="secondary" newTab event="hero-view-resume">
             View Resume<span className="sr-only"> (PDF)</span>
           </Button>
         </div>

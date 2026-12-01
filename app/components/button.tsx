@@ -5,11 +5,13 @@ export function Button({
   children,
   variant = "primary",
   newTab,
+  event,
 }: {
   href: string;
   children: React.ReactNode;
   variant?: "primary" | "secondary";
   newTab?: boolean;
+  event?: string;
 }) {
   const base =
     "inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-all";
@@ -22,6 +24,7 @@ export function Button({
     return (
       <a
         href={href}
+        data-umami-event={event}
         className={`${base} ${styles}`}
         target="_blank"
         rel="noopener noreferrer"
@@ -33,7 +36,7 @@ export function Button({
   }
 
   return (
-    <Link href={href} className={`${base} ${styles}`}>
+    <Link href={href} data-umami-event={event} className={`${base} ${styles}`}>
       {children}
     </Link>
   );

@@ -27,6 +27,7 @@ export default function BackToTop() {
     <button
       type="button"
       onClick={scrollToTop}
+      data-umami-event="back-to-top"
       aria-label="Back to top"
       title="Back to top"
       tabIndex={visible ? 0 : -1}

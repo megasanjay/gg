@@ -29,6 +29,7 @@ export default function Footer() {
               rel="noopener noreferrer me"
               target="_blank"
               href="https://www.linkedin.com/in/giselle-garcia-barroso/"
+              data-umami-event="footer-linkedin"
             >
               <ArrowIcon />
               <span className="ml-2 h-7">
@@ -42,6 +43,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               target="_blank"
               href="https://vercel.com/templates/next.js/portfolio-starter-kit"
+              data-umami-event="footer-view-source"
             >
               <ArrowIcon />
               <span className="ml-2 h-7">

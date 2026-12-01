@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { Navbar } from "./components/nav";
+import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Footer from "./components/footer";
@@ -83,9 +84,18 @@ export default function RootLayout({
         GeistMono.variable,
       )}
     >
+      <head>
+        <Script
+          defer
+          src="https://umami.sanjaysoundarajan.dev/mushroom"
+          data-website-id="df2d84e4-57b6-49fa-a2e9-61a4c90ccce8"
+          strategy="afterInteractive"
+        />
+      </head>
       <body className="antialiased max-w-3xl mx-4 mt-8 lg:mx-auto">
         <a
           href="#main-content"
+          data-umami-event="skip-to-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-70 focus:rounded-md focus:bg-neutral-900 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white dark:focus:bg-white dark:focus:text-black"
         >
           Skip to content

@@ -13,6 +13,8 @@ export default function SnowToggle() {
     <button
       type="button"
       onClick={() => setSnowPaused(!paused)}
+      data-umami-event="snow-toggle"
+      data-umami-event-state={paused ? "on" : "off"}
       aria-label="Snow effect"
       aria-pressed={!paused}
       title={paused ? "Turn snow on" : "Turn snow off"}

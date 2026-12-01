@@ -44,6 +44,8 @@ export function Navbar() {
                 <li key={path}>
                   <Link
                     href={path}
+                    data-umami-event="nav-click"
+                    data-umami-event-item={name}
                     aria-current={path === pathname ? "page" : undefined}
                     className="whitespace-nowrap transition-all hover:text-neutral-800 dark:hover:text-neutral-200 flex align-middle relative py-1 px-2 m-1"
                   >
