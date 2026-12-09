@@ -12,27 +12,25 @@ export const alt =
 
 export default function Image() {
   return new ImageResponse(
-    (
-      <div
-        tw="flex flex-col w-full h-full items-start justify-center bg-white px-24"
-        style={{ fontFamily: "sans-serif" }}
-      >
-        <div tw="flex text-2xl font-medium text-neutral-500 mb-6">
-          gisellegarcia.link
-        </div>
-        <div tw="flex text-7xl font-bold tracking-tight text-neutral-900">
-          Giselle Garcia
-        </div>
-        <div tw="flex text-3xl text-neutral-600 mt-6">
-          Environmental Compliance | Stormwater Management
-        </div>
-        <div tw="flex text-2xl text-neutral-500 mt-10">
-          CGP & Caltrans Inspections | SWPPP Development | SMARTS Reporting
-        </div>
+    <div
+      tw="flex flex-col w-full h-full items-start justify-center bg-white px-24"
+      style={{ fontFamily: "sans-serif" }}
+    >
+      <div tw="flex text-2xl font-medium text-neutral-500 mb-6">
+        gisellegarcia.link
       </div>
-    ),
+      <div tw="flex text-7xl font-bold tracking-tight text-neutral-900">
+        Giselle Garcia
+      </div>
+      <div tw="flex text-3xl text-neutral-600 mt-6">
+        Environmental Compliance | Stormwater Management
+      </div>
+      <div tw="flex text-2xl text-neutral-500 mt-10">
+        CGP & Caltrans Inspections | SWPPP Development | SMARTS Reporting
+      </div>
+    </div>,
     {
       ...size,
-    }
+    },
   );
 }

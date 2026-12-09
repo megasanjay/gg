@@ -31,11 +31,11 @@ export function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="-ml-[8px] mb-16 tracking-tight">
+    <header className="mb-16 -ml-2 tracking-tight">
       <div className="lg:sticky lg:top-20">
         <nav
           aria-label="Main"
-          className="flex flex-row flex-nowrap items-start relative px-0 pb-0 overflow-x-auto scroll-pr-6 md:relative"
+          className="relative flex scroll-pr-6 flex-row flex-nowrap items-start overflow-x-auto px-0 pb-0 md:relative"
           id="nav"
         >
           <ul className="flex flex-row flex-nowrap space-x-0 pr-10">
@@ -47,7 +47,7 @@ export function Navbar() {
                     data-umami-event="nav-click"
                     data-umami-event-item={name}
                     aria-current={path === pathname ? "page" : undefined}
-                    className="whitespace-nowrap transition-all hover:text-neutral-800 dark:hover:text-neutral-200 flex align-middle relative py-1 px-2 m-1"
+                    className="relative m-1 flex px-2 py-1 align-middle whitespace-nowrap transition-all hover:text-neutral-800 dark:hover:text-neutral-200"
                   >
                     {name}
                   </Link>

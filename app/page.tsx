@@ -42,9 +42,7 @@ export default function Page() {
               addressRegion: "CA",
               addressCountry: "US",
             },
-            sameAs: [
-              "https://www.linkedin.com/in/giselle-garcia-barroso/",
-            ],
+            sameAs: ["https://www.linkedin.com/in/giselle-garcia-barroso/"],
           }),
         }}
       />
