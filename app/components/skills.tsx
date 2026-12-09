@@ -1,38 +1,69 @@
-const categories = [
+import {
+  Briefcase,
+  CalendarCheck,
+  CloudRain,
+  CloudSun,
+  Earth,
+  FileText,
+  FlaskConical,
+  Gauge,
+  GraduationCap,
+  Landmark,
+  Leaf,
+  type LucideIcon,
+  Map as MapIcon,
+  MessagesSquare,
+  Microscope,
+  PencilRuler,
+  Presentation,
+  ScrollText,
+  SearchCheck,
+  Sheet,
+  TestTube,
+} from "lucide-react";
+
+type Skill = { label: string; icon: LucideIcon };
+
+const categories: { title: string; items: Skill[] }[] = [
   {
     title: "Environmental Compliance",
     items: [
-      "Developing SWPPP and WPCP",
-      "BMP Inspection",
-      "Creating Training Presentations",
-      "Knowledgeable of Map Design",
+      { label: "Developing SWPPP and WPCP", icon: ScrollText },
+      { label: "BMP Inspection", icon: SearchCheck },
+      { label: "Creating Training Presentations", icon: Presentation },
+      { label: "Knowledgeable of Map Design", icon: MapIcon },
     ],
   },
   {
     title: "Field & Technical",
     items: [
-      "Environmental Inspections",
-      "pH Testing",
-      "Turbidity Testing",
-      "Equipment Calibration",
-      "QPE Inspections",
-      "Weather Monitoring",
-      "Laboratory Report Review",
+      { label: "Environmental Inspections", icon: Leaf },
+      { label: "pH Testing", icon: FlaskConical },
+      { label: "Turbidity Testing", icon: TestTube },
+      { label: "Equipment Calibration", icon: Gauge },
+      { label: "QPE Inspections", icon: CloudRain },
+      { label: "Weather Monitoring", icon: CloudSun },
+      { label: "Laboratory Report Review", icon: Microscope },
     ],
   },
   {
     title: "Professional",
     items: [
-      "Client Communication",
-      "Technical Documentation",
-      "Training & Mentoring",
-      "Project Coordination",
-      "Regulatory Reporting",
+      { label: "Client Communication", icon: MessagesSquare },
+      { label: "Technical Documentation", icon: FileText },
+      { label: "Training & Mentoring", icon: GraduationCap },
+      { label: "Project Coordination", icon: CalendarCheck },
+      { label: "Regulatory Reporting", icon: Landmark },
     ],
   },
   {
     title: "Other",
-    items: ["ArcGIS", "Bluebeam", "Microsoft Office", "Excel"],
+    items: [
+      { label: "ArcGIS", icon: Earth },
+      { label: "Bluebeam", icon: PencilRuler },
+      { label: "Microsoft Office", icon: Briefcase },
+      { label: "Excel", icon: Sheet },
+    ],
   },
 ];
 
@@ -49,10 +80,15 @@ export function Skills() {
             <ul role="list" className="flex flex-wrap gap-2">
               {category.items.map((item) => (
                 <li
-                  key={item}
-                  className="rounded-full border border-neutral-200 px-3 py-1 text-sm text-neutral-700 dark:border-neutral-800 dark:text-neutral-300"
+                  key={item.label}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-neutral-200 px-3 py-1 text-sm text-neutral-700 dark:border-neutral-800 dark:text-neutral-300"
                 >
-                  {item}
+                  <item.icon
+                    aria-hidden="true"
+                    className="size-3.5 shrink-0 text-neutral-500 dark:text-neutral-400"
+                    strokeWidth={2}
+                  />
+                  {item.label}
                 </li>
               ))}
             </ul>
