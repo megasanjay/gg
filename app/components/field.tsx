@@ -1,10 +1,19 @@
+import {
+  ClipboardPen,
+  CloudRain,
+  Droplets,
+  FlaskConical,
+  HardHat,
+  MonitorUp,
+} from "lucide-react";
+
 const moments = [
-  { icon: "📍", label: "Field Inspection" },
-  { icon: "🌧️", label: "Weather Monitoring" },
-  { icon: "💧", label: "Water Sampling" },
-  { icon: "🧪", label: "pH / Turbidity Testing" },
-  { icon: "📋", label: "Inspection Documentation" },
-  { icon: "💻", label: "SMARTS / Regulatory Reporting" },
+  { icon: HardHat, label: "Field Inspection" },
+  { icon: CloudRain, label: "Weather Monitoring" },
+  { icon: Droplets, label: "Water Sampling" },
+  { icon: FlaskConical, label: "pH / Turbidity Testing" },
+  { icon: ClipboardPen, label: "Inspection Documentation" },
+  { icon: MonitorUp, label: "SMARTS / Regulatory Reporting" },
 ];
 
 export function Field() {
@@ -28,9 +37,11 @@ export function Field() {
             key={moment.label}
             className="flex flex-col items-center gap-2 rounded-lg border border-neutral-200 p-4 text-center dark:border-neutral-800"
           >
-            <span aria-hidden="true" className="text-2xl">
-              {moment.icon}
-            </span>
+            <moment.icon
+              aria-hidden="true"
+              className="size-6 text-neutral-500 dark:text-neutral-400"
+              strokeWidth={1.75}
+            />
             <span className="text-sm text-neutral-700 dark:text-neutral-300">
               {moment.label}
             </span>
